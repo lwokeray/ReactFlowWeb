@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+@import '@xyflow/react/dist/style.css';
+
+:root {
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+  width: 100%;
+  overflow: hidden;
+}
+
+.react-flow__node.dimmed,
+.react-flow__edge.dimmed {
+  opacity: 0.18;
+  transition: opacity 150ms ease-out;
+}
+
+.react-flow__node.path-highlighted {
+  filter: drop-shadow(0 0 8px rgb(59 130 246 / 0.55));
+  transition: filter 150ms ease-out;
+}
+
+.react-flow__edge.path-highlighted .react-flow__edge-path {
+  stroke: #3b82f6;
+  stroke-width: 2.5;
+}
